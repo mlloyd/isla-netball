@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Netball Shot Counter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Netball Shot Counter</h1>
+
+      <section class="stats" aria-label="Shot statistics">
+        <div class="stat">
+          <span class="stat-label">Goals</span>
+          <strong id="goals">0</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Misses</span>
+          <strong id="misses">0</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Accuracy</span>
+          <strong id="accuracy">0%</strong>
+        </div>
+      </section>
+
+      <section class="score-buttons" aria-label="Record a shot">
+        <button id="goal-button" class="shot-button goal" type="button">
+          <span class="icon" aria-hidden="true">✓</span>
+          <span>Goal</span>
+        </button>
+        <button id="miss-button" class="shot-button miss" type="button">
+          <span class="icon" aria-hidden="true">×</span>
+          <span>Miss</span>
+        </button>
+      </section>
+
+      <button id="undo-button" class="undo" type="button" disabled>Undo last shot</button>
+      <button id="reset-button" class="reset" type="button">Reset game</button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

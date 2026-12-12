@@ -1,0 +1,147 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #172033;
+  background: #eef3fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.app {
+  width: min(520px, 100%);
+  text-align: center;
+  background: #fff;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 12px 40px rgb(25 45 85 / 12%);
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: clamp(1.5rem, 6vw, 2.25rem);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.stat {
+  display: flex;
+  min-height: 92px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 16px;
+  background: #f4f7fb;
+}
+
+.stat-label {
+  color: #5d6677;
+  font-size: 0.9rem;
+}
+
+.stat strong {
+  font-size: clamp(1.5rem, 7vw, 2.2rem);
+}
+
+.score-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.shot-button {
+  min-height: 180px;
+  border: 0;
+  border-radius: 20px;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  touch-action: manipulation;
+  transition: transform 80ms ease, filter 80ms ease;
+}
+
+.shot-button:active {
+  transform: scale(0.97);
+  filter: brightness(0.92);
+}
+
+.shot-button:focus-visible,
+.undo:focus-visible,
+.reset:focus-visible {
+  outline: 4px solid #8ab4ff;
+  outline-offset: 3px;
+}
+
+.goal {
+  background: #16844a;
+}
+
+.miss {
+  background: #d84848;
+}
+
+.icon {
+  font-size: 4.5rem;
+  line-height: 1;
+}
+
+.undo,
+.reset {
+  width: 100%;
+  min-height: 48px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.undo {
+  margin-top: 12px;
+  border: 1px solid #bcc6d6;
+  background: #fff;
+  color: #172033;
+}
+
+.undo:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.reset {
+  margin-top: 8px;
+  border: 0;
+  background: #e8edf5;
+  color: #46516a;
+}
+
+@media (max-width: 420px) {
+  body {
+    padding: 12px;
+  }
+
+  .app {
+    padding: 18px;
+  }
+
+  .shot-button {
+    min-height: 150px;
+  }
+}
