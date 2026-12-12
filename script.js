@@ -1,3 +1,4 @@
+const totalShotsElement = document.querySelector("#total-shots");
 const goalsElement = document.querySelector("#goals");
 const missesElement = document.querySelector("#misses");
 const accuracyElement = document.querySelector("#accuracy");
@@ -27,6 +28,7 @@ function updateDisplay() {
   const total = goals + misses;
   const accuracy = total === 0 ? 0 : Math.round((goals / total) * 100);
 
+  totalShotsElement.textContent = total;
   goalsElement.textContent = goals;
   missesElement.textContent = misses;
   accuracyElement.textContent = `${accuracy}%`;
